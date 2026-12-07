@@ -3,22 +3,22 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Estatísticas Individuais · Brasileirão Data</title>
-    <link rel="stylesheet" href="../styles/global.css" />
-    <link rel="stylesheet" href="../styles/estatisticas.css" />
+    <title>Estatísticas Individuais · FBREFData</title>
+    <link rel="stylesheet" href="./styles/global.css" />
+    <link rel="stylesheet" href="./styles/estatisticas.css" />
   </head>
-  <body>
+  <body data-pagina="estatisticas">
     <header class="nav">
       <div class="nav-in">
         <a class="logo" href="estatisticas.html"
-          ><span class="badge">B</span>Brasileirão <b>Data</b></a
+          ><span class="badge">FB</span><b>FBREFData</b></a
         >
         <nav>
-          <a href="estatisticas.html" class="active">Estatísticas Individuais</a
-          ><a href="comparador.html" class="">Comparador de Times</a
-          ><a href="comparador-jogadores.html" class=""
-            >Comparador de Jogadores</a
+          <a href="estatisticas.html" class="active"
+            >Estatísticas Individuais</a
           >
+          <a href="comparador.html">Comparador de Times</a>
+          <a href="comparador-jogadores.html">Comparador de Jogadores</a>
         </nav>
       </div>
     </header>
@@ -51,6 +51,6 @@
         Selecione um time, uma posição e um jogador para exibir as estatísticas.
       </section>
     </main>
-    <script type="module" src="../scripts/estatisticas.js"></script>
+    <script type="module" src="../src/main.ts"></script>
   </body>
 </html>
